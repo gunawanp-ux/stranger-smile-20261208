@@ -9,7 +9,7 @@ import os
 
 ENTRY = (
     "You have no idea how much better this ordinary Tuesday got "
-    "the moment you smiled at a total stranger like me."
+    "the moment you smiled at a total stranger -- thank you for that."
 )
 
 MAX_CHARS = 280
